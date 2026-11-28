@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="./banner.png" alt="Banner" width="100%">
+  <img src="https://i.imgur.com/rjpxnbz.png">
 </p>
-<p align="center">
 
 <p align="center"> https://digitalcolours.atabook.org/
 
