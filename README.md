@@ -1,8 +1,7 @@
 <p align="center">
-  <img src="https://i.imgur.com/rjpxnbz.png">
+  <img src="https://i.imgur.com/RW49Yct.jpeg">
 </p>
 
-<p align="center"> https://digitalcolours.atabook.org/
 
 
 
