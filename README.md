@@ -1,3 +1,5 @@
+<p align="center"> 🌱 Ren / Mawrs 
+  <p align="center"> hamster enthusiast and proper care advocate 
 <p align="center"> I have a hamster named Onion and I post daily photos and videos on him on here! 
 <p align="center"> https://dailyonion.carrd.co/
 <p align="center">
